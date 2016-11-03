@@ -13,7 +13,7 @@
 * `$ pip install matplotlib`
 
 #### 2. Start Jupyter notebook server
-##### To start the Jupyter notebook server, in Cygwin, type `$ jupyter notebook` or without browser `$ jupyter notebook --no-browser` [guidance from Jupyter website](http://jupyter.readthedocs.io/en/latest/running.html#id5), then some info will show with a localhost address from which you can access to the notebook. You will see
+##### To start the Jupyter notebook server, in Cygwin, type `$ jupyter notebook` or without browser `$ jupyter notebook --no-browser` ([guidance from Jupyter website](http://jupyter.readthedocs.io/en/latest/running.html#id5)), then some info will show with a localhost address from which you can access to the notebook. You will see
 ```bash
 $ jupyter notebook --no-browser
 [I 23:59:12.696 NotebookApp] The port 8888 is already in use, trying another port.
