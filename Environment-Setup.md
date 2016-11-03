@@ -33,7 +33,22 @@ $ jupyter notebook --no-browser
 ##### It's not from Cygwin, but the same thing, if you have X11 running with a browser installed in Cygwin, you can also access the notebook from Cygwin, but for now, I don't want to install a browser in Cygwin and start X11 everytime I want to use the notebook)
 
 ----
-### TensorFlow 101
+### Install TensorFlow Package
+#### 0. New Compilation Problem:
+```bash
+    gcc: numpy/core/src/multiarray/numpyos.c
+    numpy/core/src/multiarray/numpyos.c:18:21: fatal error: xlocale.h: No such file or directory
+    compilation terminated.
+    numpy/core/src/multiarray/numpyos.c:18:21: fatal error: xlocale.h: No such file or directory
+    compilation terminated.
+    error: Command "gcc -fno-strict-aliasing -ggdb -O2 -pipe -Wimplicit-function-declaration -fdebug-prefix-map=/usr/src/ports/python/python-2.7.12-1.x86_64/build=/usr/src/debug/python-2.7.12-1 -fdebug-prefix-map=/usr/src/ports/python/python-2.7.12-1.x86_64/src/Python-2.7.12=/usr/src/debug/python-2.7.12-1 -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -DHAVE_NPY_CONFIG_H=1 -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE=1 -D_LARGEFILE64_SOURCE=1 -Ibuild/src.cygwin-2.6.0-x86_64-2.7/numpy/core/src/private -Inumpy/core/include -Ibuild/src.cygwin-2.6.0-x86_64-2.7/numpy/core/include/numpy -Inumpy/core/src/private -Inumpy/core/src -Inumpy/core -Inumpy/core/src/npymath -Inumpy/core/src/multiarray -Inumpy/core/src/umath -Inumpy/core/src/npysort -I/usr/include/python2.7 -Ibuild/src.cygwin-2.6.0-x86_64-2.7/numpy/core/src/private -Ibuild/src.cygwin-2.6.0-x86_64-2.7/numpy/core/src/private -Ibuild/src.cygwin-2.6.0-x86_64-2.7/numpy/core/src/private -c numpy/core/src/multiarray/numpyos.c -o build/temp.cygwin-2.6.0-x86_64-2.7/numpy/core/src/multiarray/numpyos.o" failed with exit status 1
+
+    ----------------------------------------
+  Rolling back uninstall of numpy
+Command "/usr/bin/python -u -c "import setuptools, tokenize;__file__='/tmp/pip-build-4ndBIo/numpy/setup.py';exec(compile(getattr(tokenize, 'open', open)(__file__).read().replace('\r\n', '\n'), __file__, 'exec'))" install --record /tmp/pip-acGV16-record/install-record.txt --single-version-externally-managed --compile" failed with error code 1 in /tmp/pip-build-4ndBIo/numpy/
+
+```
+#### As you can see, there are some warnings(actually I got lots of them, here I show the last few). Maybe it's not a good idea to do in this way in Cygwin, but will just keep trying.
 
 
 
