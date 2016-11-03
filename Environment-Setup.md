@@ -6,11 +6,13 @@
 * libX11-devel 
 * libfreetype-devel 
 * pnglib
+* (maybe others which were installed with existed packages, you might run into different error message if any missing)
 
 
 #### 1. In Cygwin, use `pip` to install Jupyter and matplotlib 
 * `$ pip install jupyter`
-* `$ pip install matplotlib`
+* `$ pip install matplotlib`, if you correctly install/download the required package and most importantly the python source from Cygwin package manager, you will be free with headache. What I encountered is error message "Python.h: no such file or directory" at the last stage of compilation when used pip to install matplotlib. That why I mentioned the necessity of choosing source when installing packages.
+
 
 #### 2. Start Jupyter notebook server
 ##### To start the Jupyter notebook server, in Cygwin, type `$ jupyter notebook` or without browser `$ jupyter notebook --no-browser` ([guidance from Jupyter website](http://jupyter.readthedocs.io/en/latest/running.html#id5)), then some info will show with a localhost address from which you can access to the notebook. You will see
