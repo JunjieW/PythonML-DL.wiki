@@ -1,6 +1,6 @@
 ### How to setup Jupyter in Cygwin (Updated 2016/11/02)
 #### 0. Cygwin install packages: 
-##### make sure install both binary and source, or you will probably get compiling errors.
+##### make sure install both binary ****and source, or you will probably get compiling errors.
 * python
 * python-devel (maybe if you download python source, you won't need this)
 * libX11-devel 
@@ -13,7 +13,7 @@
 * `$ pip install matplotlib`
 
 #### 2. Start Jupyter notebook server
-##### To start the Jupyter notebook server, in Cygwin, type `$ jupyter notebook` or without browser `$ jupyter notebook --no-browser` [ref](http://jupyter.readthedocs.io/en/latest/running.html#id5), then some info will show with a localhost address from which you can access to the notebook. You will see
+##### To start the Jupyter notebook server, in Cygwin, type `$ jupyter notebook` or without browser `$ jupyter notebook --no-browser` [guidance from Jupyter website](http://jupyter.readthedocs.io/en/latest/running.html#id5), then some info will show with a localhost address from which you can access to the notebook. You will see
 ```bash
 $ jupyter notebook --no-browser
 [I 23:59:12.696 NotebookApp] The port 8888 is already in use, trying another port.
