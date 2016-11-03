@@ -46,9 +46,19 @@ $ jupyter notebook --no-browser
     ----------------------------------------
   Rolling back uninstall of numpy
 Command "/usr/bin/python -u -c "import setuptools, tokenize;__file__='/tmp/pip-build-4ndBIo/numpy/setup.py';exec(compile(getattr(tokenize, 'open', open)(__file__).read().replace('\r\n', '\n'), __file__, 'exec'))" install --record /tmp/pip-acGV16-record/install-record.txt --single-version-externally-managed --compile" failed with error code 1 in /tmp/pip-build-4ndBIo/numpy/
-
 ```
+
 #### As you can see, there are some warnings(actually I got lots of them, here I show the last few). Maybe it's not a good idea to do in this way in Cygwin, but will just keep trying.
+
+
+#### Try to `$ pip install numpy`, but no update done, so try to `$ pip install tensorflow` agin. Installation terminates with same error.
+
+#### Okay, I realize that xlocate.h missing might be caused by the same reason, package missing, but what package. xlocate.h -- maybe X11? Let me check from Cygwin package manager. 
+
+#### True, no X11 server. I thought I've it, but not the case, only 'xorg-x11-fronts-*' for X-forwarding. So let me install `X11nvc` package, and we will see.
+
+
+
 
 
 
