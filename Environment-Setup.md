@@ -23,6 +23,7 @@ $ jupyter notebook --no-browser
 [I 23:59:12.789 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
 ```
 ##### Note: if you're not running wiht X11, you will get a warning if you start with the default mode with browser, but it still works.
+##### One more thing to mention is that, the current dir you start Jupyter Notebook server will be the startup folder shown on the Notebook web interface, more guidance can be found in the Jupyter Quick Start Guide.
 
 
 #### 3. Enjoy
