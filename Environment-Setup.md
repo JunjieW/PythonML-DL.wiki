@@ -57,6 +57,10 @@ Command "/usr/bin/python -u -c "import setuptools, tokenize;__file__='/tmp/pip-b
 
 #### True, no X11 server. I thought I've it, but not the case, only 'xorg-x11-fronts-*' for X-forwarding. So let me install `X11nvc` package, and we will see.
 
+#### Fail again, try to search on what package would include this .h file, then found `libX11`. Give it a try.
+
+####
+
 
 
 
